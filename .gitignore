@@ -1,0 +1,26 @@
+# ===== .NET（阶段二起生效）=====
+bin/
+obj/
+*.user
+.vs/
+TestResults/
+*.binlog
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.conda-env/
+.venv/
+*.egg-info/
+
+# ===== 大文件与生成物 =====
+# .pt 训练权重不进 git（脚本自动下载），.onnx 部署权重进 git
+models/*.pt
+models/*.cache
+.tmp/
+
+# ===== IDE / OS =====
+.idea/
+*.swp
+Thumbs.db
+desktop.ini

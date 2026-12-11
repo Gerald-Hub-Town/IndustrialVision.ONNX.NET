@@ -1,0 +1,32 @@
+[
+  {
+    "image": "000000000139.jpg",
+    "preprocessed": "000000000139_preprocessed.npy",
+    "raw_output": "000000000139_raw_output.npy",
+    "detections": "000000000139_detections.json"
+  },
+  {
+    "image": "000000039769.jpg",
+    "preprocessed": null,
+    "raw_output": null,
+    "detections": "000000039769_detections.json"
+  },
+  {
+    "image": "000000184791.jpg",
+    "preprocessed": null,
+    "raw_output": null,
+    "detections": "000000184791_detections.json"
+  },
+  {
+    "image": "000000289393.jpg",
+    "preprocessed": null,
+    "raw_output": null,
+    "detections": "000000289393_detections.json"
+  },
+  {
+    "image": "000000480985.jpg",
+    "preprocessed": null,
+    "raw_output": null,
+    "detections": "000000480985_detections.json"
+  }
+]

@@ -1,0 +1,10 @@
+# 阶段一 Python 基准侧依赖（2026-12 实测锁定版本，Windows x64 / Python 3.11）
+# 安装：pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+ultralytics==8.4.233
+onnx==1.23.2
+onnxruntime==1.32.0
+onnxslim==0.1.99
+opencv-python==5.1.0.95
+numpy==2.4.6
+torch==2.15.0
+torchvision==0.29.2

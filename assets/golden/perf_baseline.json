@@ -1,0 +1,50 @@
+{
+  "model": "yolov8n.onnx",
+  "records": [
+    {
+      "image": "000000000139.jpg",
+      "provider": "CPUExecutionProvider",
+      "warmup_runs": 3,
+      "timed_runs": 20,
+      "latency_ms_median": 46.292,
+      "latency_ms_mean": 46.401,
+      "latency_ms_p95": 50.377
+    },
+    {
+      "image": "000000039769.jpg",
+      "provider": "CPUExecutionProvider",
+      "warmup_runs": 3,
+      "timed_runs": 20,
+      "latency_ms_median": 48.258,
+      "latency_ms_mean": 50.404,
+      "latency_ms_p95": 62.14
+    },
+    {
+      "image": "000000184791.jpg",
+      "provider": "CPUExecutionProvider",
+      "warmup_runs": 3,
+      "timed_runs": 20,
+      "latency_ms_median": 49.53,
+      "latency_ms_mean": 49.417,
+      "latency_ms_p95": 54.6
+    },
+    {
+      "image": "000000289393.jpg",
+      "provider": "CPUExecutionProvider",
+      "warmup_runs": 3,
+      "timed_runs": 20,
+      "latency_ms_median": 48.458,
+      "latency_ms_mean": 50.433,
+      "latency_ms_p95": 65.887
+    },
+    {
+      "image": "000000480985.jpg",
+      "provider": "CPUExecutionProvider",
+      "warmup_runs": 3,
+      "timed_runs": 20,
+      "latency_ms_median": 53.096,
+      "latency_ms_mean": 51.8,
+      "latency_ms_p95": 55.564
+    }
+  ]
+}
