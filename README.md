@@ -1,5 +1,7 @@
 # IndustrialVision.ONNX.NET
 
+![.NET](https://img.shields.io/badge/.NET-8.0-512BD4) ![Python](https://img.shields.io/badge/Python-3.11-3776AB) ![YOLOv8](https://img.shields.io/badge/YOLOv8-detect-blue) ![ONNX%20Runtime](https://img.shields.io/badge/ONNX%20Runtime-1.32-gray) ![License](https://img.shields.io/badge/license-MIT-green)
+
 **从 .NET 工程师视角打通"工业视觉检测"的 AI 应用工程化落地全链路。**
 
 本项目演示并实现：如何把一个在 Python 生态训练的目标检测模型（YOLOv8），通过 ONNX 标准中间表示部署到 .NET 侧，完成 **推理结果对齐 → 性能优化 → 模拟产线微架构** 的完整工程闭环。不是调库 demo，而是一份可复现、可度量、可迁移的工程实践记录。
