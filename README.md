@@ -16,8 +16,8 @@
 
 | 阶段 | 内容 | 关键产出 | 状态 |
 |---|---|---|---|
-| 一 | Python 侧基准：加载 YOLOv8 → 导出 ONNX → 黄金标准评估集 | golden 三段数据 + 基准耗时 | 进行中 |
-| 二 | C# 基础闭环：预处理/推理/后处理重写，与 Python 结果对齐 | `Onnx.Inference` 库 + 对齐测试（误差 < 1e-3） | 未开始 |
+| 一 | Python 侧基准：加载 YOLOv8 → 导出 ONNX → 黄金标准评估集 | golden 三段数据 + 基准耗时 | 完成 `v0.1.0` |
+| 二 | C# 基础闭环：预处理/推理/后处理重写，与 Python 结果对齐 | `Onnx.Inference` 库 + 对齐测试（误差 < 1e-3） | 完成 `v0.2.0` |
 | 三 | 性能优化：GPU Provider + ArrayPool 内存池 + INT8 量化 + 压测 | BenchmarkDotNet 报告（FPS/延迟/GC） | 未开始 |
 | 四 | 模拟产线：相机模拟 → 有界队列背压 → 异步消费 → 落库报警 | `Pipeline` 可运行演示 + 架构图 | 未开始 |
 
@@ -38,6 +38,17 @@ IndustrialVision.ONNX.NET/
 ├── tests/                 # 阶段二起：Python↔C# 对齐测试
 └── benchmarks/            # 阶段三：BenchmarkDotNet
 ```
+
+## 快速开始（阶段二：C# 侧）
+
+要求：.NET SDK 8+，且已完成阶段一（`models/yolov8n.onnx` 与 `assets/golden` 存在）。
+
+```powershell
+dotnet test tests/IndustrialVision.Onnx.Tests
+# 7 项对齐测试全绿 = C# 管线与 Python 黄金基线逐位对齐（A/B 段 1e-6，端到端 ~1e-6）
+```
+
+测试矩阵与设计说明见 [docs/stage2.md](docs/stage2.md)。
 
 ## 快速开始（阶段一：Python 侧）
 
